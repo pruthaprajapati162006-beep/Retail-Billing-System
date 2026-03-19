@@ -1,0 +1,11 @@
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail billling system.csproj.AssemblyReference.cache
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail_billling_system.Properties.Resources.resources
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail billling system.csproj.GenerateResource.cache
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail billling system.csproj.CoreCompileInputs.cache
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\bin\Debug\Retail billling system.exe.config
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\bin\Debug\Retail billling system.exe
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\bin\Debug\Retail billling system.pdb
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail billling system.exe
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail billling system.pdb
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\Retail billling system.exe.config
+C:\Users\PRUTHA\source\repos\Retail billling system\Retail billling system\obj\Debug\RetailBillingSystem.LoginForm.resources
